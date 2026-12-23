@@ -8,7 +8,7 @@ Internship deliverables and daily tasks at **Cynaris Solutions**.
 
 | Day | Folder | Topic & Deliverables | Branch |
 |-----|--------|----------------------|--------|
-| Day 4 | `week-2/day-4/` | Data cleaning deliverables and documentation (`README.md`) | `feature/week-2-day-4` |
+| Day 4 | [`week-2/day-4/`](week-2/day-4/) | Data cleaning deliverables and documentation (`README.md`) | `feature/week-2-day-4` |
 
 ## Branching & Workflow
 
